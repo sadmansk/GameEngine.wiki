@@ -4,18 +4,19 @@ Welcome to the GameEngine wiki! I plan to document the engine architecture and d
 ###Design Decisions
 Designing comes first and foremost, and in my opinion one of the most important things during development. A badly thought out design will be harder to debug, perform slower, and hard to work on. It also limits future development in case of expansion of the program. I will post a UML diagram very soon addressing the general road-map of the engine. But for starters, we have the main program, which starts an instance of the core engine class. The core engine acts as the main hub between all the features and classes in the project. It contains a window object, to show things on the screen, and a game object to handle input, execute logic, run the game loop, etc. As the project goes, I hope to add handles for the 3d graphics rendering pipeline as well as physics libraries.
 
-###Class Contents (strike-through means that the feature is planned, but not implemented)
-* CoreEngine
-* Window
-* Game
-* Input
-* Time
+###Class Contents
+* [CoreEngine](https://github.com/sadmansk/GameEngine/wiki/Core-Engine-Class)
+* [Window](https://github.com/sadmansk/GameEngine/wiki/Window-Class)
+* [Game](https://github.com/sadmansk/GameEngine/wiki/Game-Class)
+* [Input](https://github.com/sadmansk/GameEngine/wiki/Input-Class)
+* [Time](https://github.com/sadmansk/GameEngine/wiki/Time-Class)
 * ~~Mesh~~
 * ~~Texture~~
 * ~~Shader~~
 * ~~Physics~~
+*(strike-through means that the feature is planned, but not implemented)*
 
-###Library References
+###Library and References
 I will provide links to the different tools that I used or plan to use here in case anyone wants start their own game engine project:
 <strong>IDE: </strong>[Visual Studio 2013](https://www.visualstudio.com/en-us/downloads/download-visual-studio-vs.aspx)  
 <strong>Libraries: </strong>[GL Mathematics](http://sourceforge.net/projects/ogl-math/), [GLEW](http://glew.sourceforge.net/), [Simple Directmedia Library](https://www.libsdl.org/download-2.0.php).  
