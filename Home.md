@@ -10,10 +10,10 @@ Designing comes first and foremost, and in my opinion one of the most important 
 * Game
 * Input
 * Time
-* ~Mesh~
-* ~Texture~
-* ~Shader~
-* ~Physics~
+* ~~Mesh~~
+* ~~Texture~~
+* ~~Shader~~
+* ~~Physics~~
 
 ###Library References
 I will provide links to the different tools that I used or plan to use here in case anyone wants start their own game engine project:
