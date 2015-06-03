@@ -17,7 +17,7 @@ Designing comes first and foremost, and in my opinion one of the most important 
 *(strike-through means that the feature is planned, but not implemented)*
 
 ###Library and References
-I will provide links to the different tools that I used or plan to use here in case anyone wants start their own game engine project:
+I will provide links to the different tools that I used or plan to use here in case anyone wants start their own game engine project:  
 <strong>IDE: </strong>[Visual Studio 2013](https://www.visualstudio.com/en-us/downloads/download-visual-studio-vs.aspx)  
 <strong>Libraries: </strong>[GL Mathematics](http://sourceforge.net/projects/ogl-math/), [GLEW](http://glew.sourceforge.net/), [Simple Directmedia Library](https://www.libsdl.org/download-2.0.php).  
 <strong>Languages: </strong>C, C++, GLSL.
