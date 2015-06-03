@@ -13,7 +13,7 @@ Designing comes first and foremost, and in my opinion one of the most important 
 * ~~Mesh~~
 * ~~Texture~~
 * ~~Shader~~
-* ~~Physics~~
+* ~~Physics~~  
 *(strike-through means that the feature is planned, but not implemented)*
 
 ###Library and References
