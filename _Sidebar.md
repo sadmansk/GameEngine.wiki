@@ -1,1 +1,1 @@
-This project follows architectural decisions very similar to [TheBennyBox's 3d Game Engine Tutorial](https://www.youtube.com/playlist?list=PLEETnX-uPtBXP_B2yupUKlflXBznWIlL5).
+This project follows architectural decisions very similar to [TheBennyBox's 3d Game Engine Tutorial](https://www.youtube.com/playlist?list=PLEETnX-uPtBXP_B2yupUKlflXBznWIlL5). A lot of the things that I have learned for this project was from reading *Learning Modern 3D Graphics Programming* by *Jason McKesson*.
