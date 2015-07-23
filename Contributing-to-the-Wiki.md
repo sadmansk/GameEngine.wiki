@@ -13,7 +13,7 @@ Currently, I'm not accepting any contributions to the code base, since it's stil
 
 ####Member functions:
 |Name|Return Type|Visibility|Parameters|Description|
-|-------------|-----------|----------|-|-----------|
+|-------------|-----------|----------|--------|-----------|
 
 * Use coding syntax when mentioning member variables and functions, visibility as well as most variable types. If the variable is an object defined in this project, then hyperlink the object's wiki page to the text.
 * The description for the variables and functions should be short yet descriptive. Do not discuss implementation, rather just describe their functions. Oh and no full stops, keep it one sentence.
