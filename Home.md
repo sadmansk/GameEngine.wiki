@@ -28,6 +28,9 @@ Designing comes first and foremost, and in my opinion one of the most important 
 
 *(strike-through means that the feature is planned, but not implemented)*
 
+###Contributing
+Currently, I'm not accepting any contributions to the code base, since it's still in very early development phase. However, if you still want to help out and assuming you have a good understanding of the code base, you can help me add documentation to this wiki. Here are some [guidelines](https://github.com/sadmansk/GameEngine/wiki/Contributing-to-the-Wiki) to keep in mind for contributing.
+
 ###Library and References
 I will provide links to the different tools that I used or plan to use here in case anyone wants start their own game engine project:  
 <strong>IDE: </strong>[Visual Studio 2013](https://www.visualstudio.com/en-us/downloads/download-visual-studio-vs.aspx)  
