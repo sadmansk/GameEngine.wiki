@@ -18,7 +18,7 @@ Designing comes first and foremost, and in my opinion one of the most important 
 * [Shader](https://github.com/sadmansk/GameEngine/wiki/Shader-Class)
 * [Transform](https://github.com/sadmansk/GameEngine/wiki/Transform-Class)
 * [Camera](https://github.com/sadmansk/GameEngine/wiki/Camera-Class)
-* ~~Texture~~
+* [Texture](https://github.com/sadmansk/GameEngine/wiki/Texture-Class)
 
 ####~~Lighting~~
 
